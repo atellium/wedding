@@ -95,6 +95,12 @@
       -webkit-font-smoothing: antialiased;
     }
 
+    .numeric,
+    .story-year-pagination .swiper-pagination-bullet {
+      font-family: 'Great Vibes', cursive;
+      font-weight: 400;
+    }
+
     /* Subtle Handcrafted Paper Texture Overlay */
     .paper-texture {
       background-image:
@@ -436,7 +442,6 @@
       background: #FFF9F0;
       border: 1px solid rgba(201, 164, 106, 0.55);
       color: #342A2D;
-      font-family: 'Cormorant Garamond', Georgia, serif;
       font-size: 0.95rem;
       font-weight: 700;
       opacity: 0.75;
@@ -525,12 +530,12 @@
               <div class="relative p-3 sm:p-4 bg-cream rounded-t-full rounded-b-2xl border border-gold/60 shadow-[0_20px_50px_rgba(107,30,53,0.12)]">
                 <div class="relative p-1.5 rounded-t-full rounded-b-xl border border-vermilion/30 bg-ivory">
                   <img
-                    src="images/joint_image.png"
+                    src="images/new_intro_banner.png"
                     alt="Srabanti and Rupam traditional Bengali wedding portrait"
                     class="hidden sm:block w-full aspect-[4/5] object-cover rounded-t-full rounded-b-lg"
                   />
                   <img
-                    src="images/intro-banner.jpg"
+                    src="images/new_intro_banner.png"
                     alt="Srabanti and Rupam portrait"
                     class="block sm:hidden w-full aspect-[4/4.6] object-cover rounded-t-full rounded-b-lg"
                   />
@@ -566,7 +571,7 @@
               <div class="hidden sm:flex absolute -bottom-4 -right-4 w-20 h-20 rounded-full bg-royal text-cream border-2 border-gold shadow-lg flex-col items-center justify-center text-center p-2 animate-float-delayed">
                 <span class="font-bengali text-xs text-goldLight leading-tight">শুভ</span>
                 <span class="font-serif text-sm font-semibold tracking-wider">DEC</span>
-                <span class="font-serif text-lg font-bold leading-none text-goldLight">2026</span>
+                <span class="numeric text-lg font-bold leading-none text-goldLight">2026</span>
               </div>
             </div>
           </div>
@@ -633,12 +638,12 @@
                   <div class="mt-3.5 flex items-center gap-3.5">
                     <div
                       class="shrink-0 w-14 h-14 rounded-xl bg-royal text-cream border border-gold flex flex-col items-center justify-center shadow-xs">
-                      <span class="font-serif text-2xl font-bold leading-none text-goldLight">11</span>
+                      <span class="numeric text-2xl font-bold leading-none text-goldLight">11</span>
                       <span class="text-[9px] uppercase tracking-[0.2em] text-cream/85 mt-1">DEC</span>
                     </div>
                     <div>
                       <p class="font-serif text-lg sm:text-xl font-semibold text-charcoal leading-tight">
-                        Friday, 2026
+                        Friday, <span class="numeric">2026</span>
                       </p>
                       <p class="text-xs text-charcoal/75 mt-1 flex items-center gap-1">
                         <svg class="w-3.5 h-3.5 text-vermilion shrink-0" fill="none" stroke="currentColor" stroke-width="2"
@@ -684,12 +689,12 @@
                   <div class="mt-3.5 flex items-center gap-3.5">
                     <div
                       class="shrink-0 w-14 h-14 rounded-xl bg-ivory text-royal border border-gold flex flex-col items-center justify-center shadow-xs">
-                      <span class="font-serif text-2xl font-bold leading-none text-royal">12</span>
+                      <span class="numeric text-2xl font-bold leading-none text-royal">12</span>
                       <span class="text-[9px] uppercase tracking-[0.2em] text-vermilion font-semibold mt-1">DEC</span>
                     </div>
                     <div>
                       <p class="font-serif text-lg sm:text-xl font-semibold text-charcoal leading-tight">
-                        Saturday, 2026
+                        Saturday, <span class="numeric">2026</span>
                       </p>
                       <p class="text-xs text-charcoal/75 mt-1 flex items-center gap-1">
                         <svg class="w-3.5 h-3.5 text-vermilion shrink-0" fill="none" stroke="currentColor" stroke-width="2"
@@ -741,25 +746,25 @@
         <div class="mt-6 md:mt-12 grid grid-cols-2 sm:grid-cols-4 gap-3 md:gap-6 max-w-3xl mx-auto">
           <div class="countdown-card bg-ivory paper-texture border border-gold/60 rounded-2xl p-5 sm:p-7 shadow-xs relative">
             <div class="absolute inset-1.5 border border-gold/25 rounded-xl pointer-events-none"></div>
-            <span id="cd-days" class="block font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-royal">00</span>
+            <span id="cd-days" class="block numeric text-4xl sm:text-5xl lg:text-6xl font-semibold text-royal">00</span>
             <span class="block mt-2 text-xs uppercase tracking-[0.22em] text-charcoal/75 font-medium">Days</span>
           </div>
 
           <div class="countdown-card bg-ivory paper-texture border border-gold/60 rounded-2xl p-5 sm:p-7 shadow-xs relative">
             <div class="absolute inset-1.5 border border-gold/25 rounded-xl pointer-events-none"></div>
-            <span id="cd-hours" class="block font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-royal">00</span>
+            <span id="cd-hours" class="block numeric text-4xl sm:text-5xl lg:text-6xl font-semibold text-royal">00</span>
             <span class="block mt-2 text-xs uppercase tracking-[0.22em] text-charcoal/75 font-medium">Hours</span>
           </div>
 
           <div class="countdown-card bg-ivory paper-texture border border-gold/60 rounded-2xl p-5 sm:p-7 shadow-xs relative">
             <div class="absolute inset-1.5 border border-gold/25 rounded-xl pointer-events-none"></div>
-            <span id="cd-minutes" class="block font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-royal">00</span>
+            <span id="cd-minutes" class="block numeric text-4xl sm:text-5xl lg:text-6xl font-semibold text-royal">00</span>
             <span class="block mt-2 text-xs uppercase tracking-[0.22em] text-charcoal/75 font-medium">Minutes</span>
           </div>
 
           <div class="countdown-card bg-ivory paper-texture border border-gold/60 rounded-2xl p-5 sm:p-7 shadow-xs relative">
             <div class="absolute inset-1.5 border border-gold/25 rounded-xl pointer-events-none"></div>
-            <span id="cd-seconds" class="block font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-vermilion">00</span>
+            <span id="cd-seconds" class="block numeric text-4xl sm:text-5xl lg:text-6xl font-semibold text-vermilion">00</span>
             <span class="block mt-2 text-xs uppercase tracking-[0.22em] text-charcoal/75 font-medium">Seconds</span>
           </div>
         </div>
@@ -801,7 +806,7 @@
     
           <!-- Slider Prev / Next Controls -->
           <div class="flex items-center justify-center md:justify-end gap-3">
-            <span id="story-active-year-label" class="font-serif text-lg font-bold text-royal tracking-wider mr-1">
+            <span id="story-active-year-label" class="numeric text-lg font-bold text-royal tracking-wider mr-1">
               2018 • 01 / 09
             </span>
             <button type="button"
@@ -835,7 +840,7 @@
                       alt="2018 — Where It All Began"
                       class="w-full aspect-[3/4] object-cover group-hover:scale-[1.03] transition-transform duration-700" />
                     <span
-                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight font-serif text-sm font-bold border border-gold/70 shadow-xs">
+                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight numeric text-sm font-bold border border-gold/70 shadow-xs">
                       2018
                     </span>
                     <span
@@ -862,7 +867,7 @@
                       alt="2019 — Getting to Know Each Other" loading="lazy"
                       class="w-full aspect-[3/4] object-cover group-hover:scale-[1.03] transition-transform duration-700" />
                     <span
-                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight font-serif text-sm font-bold border border-gold/70 shadow-xs">
+                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight numeric text-sm font-bold border border-gold/70 shadow-xs">
                       2019
                     </span>
                     <span
@@ -888,7 +893,7 @@
                       alt="2020 — Growing Closer" loading="lazy"
                       class="w-full aspect-[3/4] object-cover group-hover:scale-[1.03] transition-transform duration-700" />
                     <span
-                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight font-serif text-sm font-bold border border-gold/70 shadow-xs">
+                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight numeric text-sm font-bold border border-gold/70 shadow-xs">
                       2020
                     </span>
                     <span
@@ -915,7 +920,7 @@
                       alt="2021 — Beautiful Little Moments" loading="lazy"
                       class="w-full aspect-[3/4] object-cover group-hover:scale-[1.03] transition-transform duration-700" />
                     <span
-                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight font-serif text-sm font-bold border border-gold/70 shadow-xs">
+                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight numeric text-sm font-bold border border-gold/70 shadow-xs">
                       2021
                     </span>
                     <span
@@ -942,7 +947,7 @@
                       alt="2022 — A Love That Grew Stronger" loading="lazy"
                       class="w-full aspect-[3/4] object-cover group-hover:scale-[1.03] transition-transform duration-700" />
                     <span
-                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight font-serif text-sm font-bold border border-gold/70 shadow-xs">
+                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight numeric text-sm font-bold border border-gold/70 shadow-xs">
                       2022
                     </span>
                     <span
@@ -968,7 +973,7 @@
                       alt="2023 — Memories to Cherish" loading="lazy"
                       class="w-full aspect-[3/4] object-cover group-hover:scale-[1.03] transition-transform duration-700" />
                     <span
-                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight font-serif text-sm font-bold border border-gold/70 shadow-xs">
+                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight numeric text-sm font-bold border border-gold/70 shadow-xs">
                       2023
                     </span>
                     <span
@@ -994,7 +999,7 @@
                       alt="2024 — Dreaming of Forever" loading="lazy"
                       class="w-full aspect-[3/4] object-cover group-hover:scale-[1.03] transition-transform duration-700" />
                     <span
-                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight font-serif text-sm font-bold border border-gold/70 shadow-xs">
+                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight numeric text-sm font-bold border border-gold/70 shadow-xs">
                       2024
                     </span>
                     <span
@@ -1021,7 +1026,7 @@
                       alt="2025 — The Promise of a Lifetime" loading="lazy"
                       class="w-full aspect-[3/4] object-cover group-hover:scale-[1.03] transition-transform duration-700" />
                     <span
-                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight font-serif text-sm font-bold border border-gold/70 shadow-xs">
+                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-royal/95 text-goldLight numeric text-sm font-bold border border-gold/70 shadow-xs">
                       2025
                     </span>
                     <span
@@ -1044,11 +1049,11 @@
                 <div>
                   <div class="relative overflow-hidden rounded-xl border border-gold/60 bg-royalDark">
                     <img
-                      src="images/story_2026.jpg"
+                      src="images/story_2026_new.jpg"
                       alt="2026 — Our Forever Begins" loading="lazy"
                       class="w-full aspect-[3/4] object-cover group-hover:scale-[1.03] transition-transform duration-700" />
                     <span
-                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-gold text-royalDark font-serif text-sm font-bold shadow-xs">
+                      class="absolute top-3 left-3 px-3 py-1 rounded-full bg-gold text-royalDark numeric text-sm font-bold shadow-xs">
                       2026
                     </span>
                     <span
@@ -1313,12 +1318,12 @@
                   <div
                     class="shrink-0 w-13 h-15 px-3 py-2 rounded-xl bg-royal text-cream border border-gold flex flex-col items-center justify-center">
                     <span class="text-[9px] uppercase tracking-[0.2em] text-goldLight">FRI</span>
-                    <span class="font-serif text-2xl font-bold leading-none my-0.5">11</span>
+                    <span class="numeric text-2xl font-bold leading-none my-0.5">11</span>
                     <span class="text-[9px] uppercase tracking-[0.18em] text-cream/85">DEC</span>
                   </div>
                   <div>
                     <p class="font-serif text-xl sm:text-2xl font-semibold text-royal leading-snug">
-                      Friday, 11 December 2026
+                      Friday, <span class="numeric">11</span> December <span class="numeric">2026</span>
                     </p>
                     <p class="text-sm text-charcoal/85 mt-1.5 leading-relaxed">
                       <span class="font-semibold text-charcoal">Venue:</span> Bride’s Residence,<br />
@@ -1350,12 +1355,12 @@
                   <div
                     class="shrink-0 w-13 h-15 px-3 py-2 rounded-xl bg-ivory text-royal border border-gold flex flex-col items-center justify-center">
                     <span class="text-[9px] uppercase tracking-[0.2em] text-vermilion font-semibold">SAT</span>
-                    <span class="font-serif text-2xl font-bold leading-none my-0.5">12</span>
+                    <span class="numeric text-2xl font-bold leading-none my-0.5">12</span>
                     <span class="text-[9px] uppercase tracking-[0.18em] text-charcoal/80">DEC</span>
                   </div>
                   <div>
                     <p class="font-serif text-xl sm:text-2xl font-semibold text-royal leading-snug">
-                      Saturday, 12 December 2026
+                      Saturday, <span class="numeric">12</span> December <span class="numeric">2026</span>
                     </p>
                     <p class="text-sm text-charcoal/85 mt-1.5 leading-relaxed">
                       <span class="font-semibold text-charcoal">Venue:</span> Groom’s Residence,<br />
@@ -1904,7 +1909,7 @@
             <article
               class="venue-card relative flex flex-col md:flex-row md:items-center justify-between pl-11 sm:pl-14 md:pl-0">
               <span
-                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-cream border-2 border-gold text-royal font-serif font-bold text-xs flex items-center justify-center shadow-xs z-10">
+                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-cream border-2 border-gold text-royal numeric font-bold text-xs flex items-center justify-center shadow-xs z-10">
                 01
               </span>
     
@@ -1914,7 +1919,7 @@
                   Friday • 11 Dec 2026
                 </span>
                 <p class="font-serif text-xl sm:text-2xl font-bold text-royal mt-1">
-                  By 9:00 AM
+                  By <span class="numeric">9:00</span> AM
                 </p>
               </div>
     
@@ -1938,7 +1943,7 @@
             <article
               class="venue-card relative flex flex-col md:flex-row-reverse md:items-center justify-between pl-11 sm:pl-14 md:pl-0">
               <span
-                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-gold text-royalDark border-2 border-royal font-serif font-bold text-xs flex items-center justify-center shadow-xs z-10">
+                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-gold text-royalDark border-2 border-royal numeric font-bold text-xs flex items-center justify-center shadow-xs z-10">
                 02
               </span>
     
@@ -1948,7 +1953,7 @@
                   Friday • 11 Dec 2026
                 </span>
                 <p class="font-serif text-xl sm:text-2xl font-bold text-royal mt-1">
-                  12:02 PM – 2:53 PM
+                  <span class="numeric">12:02</span> PM – <span class="numeric">2:53</span> PM
                 </p>
               </div>
     
@@ -1972,7 +1977,7 @@
             <article
               class="venue-card relative flex flex-col md:flex-row md:items-center justify-between pl-11 sm:pl-14 md:pl-0">
               <span
-                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-cream border-2 border-gold text-royal font-serif font-bold text-xs flex items-center justify-center shadow-xs z-10">
+                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-cream border-2 border-gold text-royal numeric font-bold text-xs flex items-center justify-center shadow-xs z-10">
                 03
               </span>
     
@@ -1982,7 +1987,7 @@
                   Friday • 11 Dec 2026
                 </span>
                 <p class="font-serif text-xl sm:text-2xl font-bold text-royal mt-1">
-                  5:54 PM – 8:00 PM
+                  <span class="numeric">5:54</span> PM – <span class="numeric">8:00</span> PM
                 </p>
               </div>
     
@@ -2006,7 +2011,7 @@
             <article
               class="venue-card relative flex flex-col md:flex-row-reverse md:items-center justify-between pl-11 sm:pl-14 md:pl-0">
               <span
-                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-royal text-goldLight border-2 border-gold font-serif font-bold text-xs flex items-center justify-center shadow-md z-10">
+                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-royal text-goldLight border-2 border-gold numeric font-bold text-xs flex items-center justify-center shadow-md z-10">
                 04
               </span>
     
@@ -2016,7 +2021,7 @@
                   Saturday • 12 Dec 2026 (Early Hours)
                 </span>
                 <p class="font-serif text-xl sm:text-2xl font-bold text-royal mt-1">
-                  02:17 AM – 6:12 AM
+                  <span class="numeric">02:17</span> AM – <span class="numeric">6:12</span> AM
                 </p>
               </div>
     
@@ -2039,7 +2044,7 @@
             <article
               class="venue-card relative flex flex-col md:flex-row md:items-center justify-between pl-11 sm:pl-14 md:pl-0">
               <span
-                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-cream border-2 border-gold text-royal font-serif font-bold text-xs flex items-center justify-center shadow-xs z-10">
+                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-cream border-2 border-gold text-royal numeric font-bold text-xs flex items-center justify-center shadow-xs z-10">
                 05
               </span>
     
@@ -2049,7 +2054,7 @@
                   Saturday • 12 Dec 2026
                 </span>
                 <p class="font-serif text-xl sm:text-2xl font-bold text-royal mt-1">
-                  9:00 AM
+                  <span class="numeric">9:00</span> AM
                 </p>
               </div>
     
@@ -2073,7 +2078,7 @@
             <article
               class="venue-card relative flex flex-col md:flex-row-reverse md:items-center justify-between pl-11 sm:pl-14 md:pl-0">
               <span
-                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-cream border-2 border-gold text-royal font-serif font-bold text-xs flex items-center justify-center shadow-xs z-10">
+                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-cream border-2 border-gold text-royal numeric font-bold text-xs flex items-center justify-center shadow-xs z-10">
                 06
               </span>
     
@@ -2083,7 +2088,7 @@
                   Saturday • 12 Dec 2026
                 </span>
                 <p class="font-serif text-xl sm:text-2xl font-bold text-royal mt-1">
-                  11:00 AM
+                  <span class="numeric">11:00</span> AM
                 </p>
               </div>
     
@@ -2103,25 +2108,59 @@
               </div>
             </article>
     
-            <!-- 7. BOU BHAAT & RECEPTION -->
+            <!-- 7. VAT KAPOR -->
             <article
               class="venue-card relative flex flex-col md:flex-row md:items-center justify-between pl-11 sm:pl-14 md:pl-0">
               <span
-                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-royal text-goldLight border-2 border-gold font-serif font-bold text-xs flex items-center justify-center shadow-md z-10">
+                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-8 h-8 sm:w-9 sm:h-9 rounded-full bg-cream border-2 border-gold text-royal numeric font-bold text-xs flex items-center justify-center shadow-xs z-10">
                 07
               </span>
-    
+
               <div class="md:w-[45%] md:text-right md:pr-10 mb-2 md:mb-0">
+                <span
+                  class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-cream border border-gold/60 text-[11px] uppercase tracking-[0.18em] text-vermilion font-semibold">
+                  Saturday • 12 Dec 2026
+                </span>
+                <p class="font-serif text-xl sm:text-2xl font-bold text-royal mt-1">
+                  <span class="numeric">12:00</span> PM
+                </p>
+              </div>
+
+              <div class="md:w-[45%] md:pl-10">
+                <div
+                  class="bg-cream border border-gold/60 rounded-2xl p-4 sm:p-6 shadow-xs hover:border-royal/50 transition-colors">
+                  <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
+                    <h3 class="font-serif text-xl sm:text-2xl font-semibold text-royal">
+                      Vat Kapor
+                    </h3>
+                    <span
+                      class="self-start sm:self-auto shrink-0 whitespace-nowrap font-bengali text-base sm:text-sm font-semibold text-vermilion bg-ivory px-3.5 py-1 rounded-full border border-gold/45">
+                      ভাত কাপড়
+                    </span>
+                  </div>
+                </div>
+              </div>
+            </article>
+
+            <!-- 8. BOU BHAAT & RECEPTION -->
+            <article
+              class="venue-card relative flex flex-col md:flex-row-reverse md:items-center justify-between pl-11 sm:pl-14 md:pl-0">
+              <span
+                class="absolute left-4 sm:left-5 md:left-1/2 -translate-x-1/2 w-9 h-9 sm:w-10 sm:h-10 rounded-full bg-royal text-goldLight border-2 border-gold numeric font-bold text-xs flex items-center justify-center shadow-md z-10">
+                08
+              </span>
+
+              <div class="md:w-[45%] md:text-left md:pl-10 mb-2 md:mb-0">
                 <span
                   class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-royal text-goldLight border border-gold text-[11px] uppercase tracking-[0.18em] font-semibold">
                   Saturday • 12 Dec 2026
                 </span>
                 <p class="font-serif text-xl sm:text-2xl font-bold text-royal mt-1">
-                  7:00 PM Onwards
+                  <span class="numeric">7:00</span> PM Onwards
                 </p>
               </div>
-    
-              <div class="md:w-[45%] md:pl-10">
+
+              <div class="md:w-[45%] md:pr-10">
                 <div class="bg-cream border-2 border-gold rounded-2xl p-4 sm:p-6 shadow-sm">
                   <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2">
                     <h3 class="font-serif text-xl sm:text-2xl font-semibold text-royal">
@@ -2134,7 +2173,7 @@
                   </div>
                 </div>
               </div>
-            </article>
+</article>
     
           </div>
         </div>
@@ -2258,7 +2297,7 @@
         </p>
         <div
           class="mt-2 inline-flex items-center gap-2.5 px-4 py-1 rounded-full bg-royalDark/75 border border-gold/50 text-xs tracking-[0.26em] text-goldLight font-serif font-semibold">
-          <span>11 . 12 . 2026</span>
+          <span class="numeric">11 . 12 . 2026</span>
           <span class="text-mutedRose animate-pulse-soft">♥</span>
           <span class="font-bengali tracking-normal text-[11px] text-cream/85">চিরবন্ধন</span>
         </div>
